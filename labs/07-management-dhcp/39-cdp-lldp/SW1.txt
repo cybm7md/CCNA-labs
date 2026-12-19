@@ -1,0 +1,24 @@
+enable
+configure terminal
+hostname SW1
+
+interface range FastEthernet0/1 - 2
+ switchport mode access
+ no shutdown
+ exit
+
+! CDP is enabled by default
+cdp run
+
+! LLDP: enable if your Packet Tracer switch supports the command.
+! If PT rejects "lldp run", skip it and use CDP only.
+lldp run
+
+end
+write memory
+
+! Verification
+show cdp neighbors
+show cdp neighbors detail
+show lldp neighbors
+show lldp interface

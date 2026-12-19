@@ -1,0 +1,26 @@
+enable
+configure terminal
+hostname R1
+
+! Set the clock only for lab initialization (wrong time on purpose, before NTP)
+! clock set 10:00:00 1 January 2026
+
+interface GigabitEthernet0/0
+ ip address 192.168.1.1 255.255.255.0
+ no shutdown
+ exit
+
+! NTP client — authenticated server association
+ntp authentication-key 10 md5 Cisco123
+ntp authenticate
+ntp trusted-key 10
+ntp server 192.168.1.3 key 10
+ntp update-calendar
+
+end
+write memory
+
+! Verification
+show ntp status
+show ntp associations
+show clock

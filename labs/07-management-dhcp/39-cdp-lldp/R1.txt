@@ -1,0 +1,27 @@
+enable
+configure terminal
+hostname R1
+
+interface GigabitEthernet0/0
+ ip address 192.168.1.1 255.255.255.0
+ no shutdown
+ exit
+
+! CDP is enabled by default; tune timers (optional)
+cdp run
+cdp timer 60
+cdp holdtime 180
+
+! LLDP is disabled by default on IOS — enable it globally
+lldp run
+
+end
+write memory
+
+! Verification
+show cdp neighbors
+show cdp neighbors detail
+show cdp interface
+show lldp neighbors
+show lldp neighbors detail
+show lldp interface

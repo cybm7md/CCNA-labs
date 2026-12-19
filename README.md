@@ -1,60 +1,42 @@
-# CCNA 200-301 Packet Tracer Labs
+# CCNA 200-301 Packet Tracer Labs and Screenshots
 
-Practice labs used in the article **CCNA 200-301 Packet Tracer Labs: The Complete Practical Guide (Subnetting to Security)**.
-Open each file with Cisco Packet Tracer.
+Practice labs and verified Packet Tracer screenshots for the article **CCNA 200-301 Packet Tracer Labs: The Complete Practical Guide (Subnetting to Security)**.
 
-## Labs
+Open every `.pkt` file with Cisco Packet Tracer.
 
-- [IPV6 Basic with out any edit - Copy.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/IPV6%20Basic%20with%20out%20any%20edit%20-%20Copy.pkt)
-- [IPV6 Basic with out any edit.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/IPV6%20Basic%20with%20out%20any%20edit.pkt)
-- [IPV6 OSPF.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/IPV6%20OSPF.pkt)
-- [IPV6 RIPv2.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/IPV6%20RIPv2.pkt)
-- [IPV6 Static by exit interface.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/IPV6%20Static%20by%20exit%20interface.pkt)
-- [IPv6 - IPv4 Tunnel.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/IPv6%20-%20IPv4%20Tunnel.pkt)
-- [IPv6 Static by Next Hup.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/IPv6%20Static%20by%20Next%20Hup.pkt)
-- [Inter-Vlan Routing and vlsm.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/Inter-Vlan%20Routing%20and%20vlsm.pkt)
-- [Inter-Vlan Routing.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/Inter-Vlan%20Routing.pkt)
-- [Layer 2 of Security.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/Layer%202%20of%20Security.pkt)
-- [Link Routers.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/Link%20Routers.pkt)
-- [MAN Network.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/MAN%20Network.pkt)
-- [NAT (Network Address Tranlation).pkt](https://github.com/cybm7md/CCNA-labs/raw/main/NAT%20%28Network%20Address%20Tranlation%29.pkt)
-- [NAT5.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/NAT5.pkt)
-- [Non-Multi Access ospf.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/Non-Multi%20Access%20ospf.pkt)
-- [OSPF Area 51 and 0.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/OSPF%20Area%2051%20and%200.pkt)
-- [OSPF VLSM Assignmint.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/OSPF%20VLSM%20Assignmint.pkt)
-- [OSPF VLSM.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/OSPF%20VLSM.pkt)
-- [OSPF.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/OSPF.pkt)
-- [Port Security ACL.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/Port%20Security%20ACL.pkt)
-- [RIP assimint.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/RIP%20assimint.pkt)
-- [RIPv2.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/RIPv2.pkt)
-- [Routing Summrization orginal.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/Routing%20Summrization%20orginal.pkt)
-- [Routing Summrization.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/Routing%20Summrization.pkt)
-- [SNMP of Security.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/SNMP%20of%20Security.pkt)
-- [SVI Switching Vlan Interface.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/SVI%20Switching%20Vlan%20Interface.pkt)
-- [SYSLOG of Security.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/SYSLOG%20of%20Security.pkt)
-- [Second Homework.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/Second%20Homework.pkt)
-- [Spanning Tree Protocol.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/Spanning%20Tree%20Protocol.pkt)
-- [Subneting 2.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/Subneting%202.pkt)
-- [Subneting 3.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/Subneting%203.pkt)
-- [Subneting.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/Subneting.pkt)
-- [Summrization challenge.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/Summrization%20challenge.pkt)
-- [TFTP of Security.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/TFTP%20of%20Security.pkt)
-- [Telnet vs SSH of Security.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/Telnet%20vs%20SSH%20of%20Security.pkt)
-- [Thirt Homework.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/Thirt%20Homework.pkt)
-- [Treceroute of Security.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/Treceroute%20of%20Security.pkt)
-- [VLAN challenge 2.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/VLAN%20challenge%202.pkt)
-- [VLAN challenge 3 Not Done.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/VLAN%20challenge%203%20Not%20Done.pkt)
-- [VLAN challenge.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/VLAN%20challenge.pkt)
-- [VLANs.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/VLANs.pkt)
-- [VPN-GRE Site to Site.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/VPN-GRE%20Site%20to%20Site.pkt)
-- [VPN.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/VPN.pkt)
-- [VTP.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/VTP.pkt)
-- [Wi-Fi DHCP.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/Wi-Fi%20DHCP.pkt)
-- [Wi-Fi LAN Controler.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/Wi-Fi%20LAN%20Controler.pkt)
-- [final-project.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/final-project.pkt)
-- [root guard of Security.pkt](https://github.com/cybm7md/CCNA-labs/raw/main/root%20guard%20of%20Security.pkt)
+## Structure
 
-Notes:
-- Lab files keep their original names so the download links in the article work.
-- The original Arabic-named final project file is stored as `final-project.pkt`.
-- Device names, IP addresses and topologies inside the files belong to the original labs.
+```text
+.
+├── labs/      52 Packet Tracer .pkt files in topic folders + new lab configs (R1.txt, SW1.txt, TOPOLOGY.md)
+└── images/    cover-ccna-labs.png + 43 verified lab screenshots (01-*.png to 43-*.png)
+```
+
+### Labs (`labs/`)
+
+| Folder | Topic | .pkt files |
+|---|---|---:|
+| `01-subnetting-vlsm/` | Subnetting, VLSM, route summarization | 6 |
+| `02-switching-vlans/` | VLANs, trunks, VTP, Router-on-a-Stick, SVI | 7 |
+| `03-stp-etherchannel/` | STP, STP guards, EtherChannel | 3 |
+| `04-ipv4-routing-nat-gre/` | Static routes, RIPv2, OSPF, NAT/PAT, GRE + `23-hsrp/` | 14 |
+| `05-ipv6/` | IPv6 addressing, static, RIPng, OSPFv3, tunnels | 7 |
+| `06-security/` | ACLs, DHCP snooping, port security, STP guards, SSH | 4 |
+| `07-management-dhcp/` | Syslog, NTP, SNMP, TFTP, CDP/LLDP, traceroute + `36-ntp/`, `39-cdp-lldp/` | 6 |
+| `09-wireless/` | Wireless DHCP, WLC and lightweight APs | 2 |
+| `bonus/` | Homework challenges and final project | 3 |
+| **Total** | | **52** |
+
+- `labs/README.md` — folder map and new lab details.
+- `labs/PKA_CHECKLIST.md` — map of 43 screenshots to source `.pkt` files, initial/answer states and assessment items.
+
+### Screenshots (`images/`)
+
+- `cover-ccna-labs.png` — article cover image.
+- `01-subnetting-ipconfig.png` through `43-wlc-topology.png` — 43 verified screenshots from Packet Tracer labs.
+
+## Notes
+
+- The 48 original `.pkt` files keep their original names. `final-project.pkt` is the renamed Arabic-named final project.
+- Four new `.pkt` files were built for this guide: `12-etherchannel-summary.pkt`, `23-hsrp-standby.pkt`, `36-ntp.pkt` and `39-cdp-lldp.pkt`.
+- All examples use documentation addresses (RFC 5737) or private ranges (RFC 1918). Passwords in lab files are lab-only demo values.
